@@ -1,0 +1,25 @@
+import { MetadataRoute } from "next"
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: "Nhà Của Ba Homestay | Cát Tiến Bình Định",
+    short_name: "Nhà Của Ba",
+    description: "Không gian nghỉ dưỡng chữa lành sát biển Trung Lương, Cát Tiến, Phù Cát, Bình Định.",
+    start_url: "/",
+    display: "standalone",
+    background_color: "#F8FAFC",
+    theme_color: "#0EA5E9",
+    icons: [
+      {
+        src: "/icon-192.png",
+        sizes: "192x192",
+        type: "image/png",
+      },
+      {
+        src: "/icon-512.png",
+        sizes: "512x512",
+        type: "image/png",
+      },
+    ],
+  }
+}

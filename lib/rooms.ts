@@ -1,0 +1,98 @@
+export const ROOMS = [
+  {
+    id: "ocean-breeze-double",
+    name: "Phòng Đôi Hướng Biển",
+    englishName: "Ocean Breeze Double",
+    price: "650.000",
+    desc: "Hoàn hảo cho các cặp đôi hoặc khách đi lẻ tìm kiếm không gian riêng tư, lắng nghe tiếng sóng vỗ rì rào ngay bên cửa sổ.",
+    capacity: "Tối đa 2 người lớn",
+    size: "28 m²",
+    amenities: [
+      "1 Giường King cỡ lớn",
+      "View biển trực diện",
+      "Điều hòa hai chiều",
+      "Phòng tắm khép kín",
+      "Wifi tốc độ cao",
+      "Nước uống, trà miễn phí",
+    ],
+    image: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80",
+    longDesc: "Phòng Đôi Hướng Biển (Ocean Breeze Double) là sự lựa chọn hoàn hảo cho các cặp đôi hoặc khách đi lẻ. Căn phòng được thiết kế với gam màu trung tính, tạo cảm giác thư thái và nhẹ nhàng. Khung cửa sổ kính lớn mở ra tầm nhìn bao quát đại dương, nơi bạn có thể đón những tia nắng ban mai đầu tiên và lắng nghe tiếng sóng vỗ rì rào. Không gian ấm cúng, đầy đủ tiện nghi sẽ mang đến cho bạn một kỳ nghỉ dưỡng trọn vẹn và đáng nhớ.",
+    gallery: [
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+    ],
+    features: [
+      { icon: "bed", text: "Giường King Size 1m8 x 2m" },
+      { icon: "view", text: "View biển trực diện" },
+      { icon: "bath", text: "Phòng tắm vòi hoa sen" },
+      { icon: "wifi", text: "Free Wifi" },
+      { icon: "coffee", text: "Trà & Cafe miễn phí" },
+      { icon: "ac", text: "Điều hòa không khí" },
+    ]
+  },
+  {
+    id: "sea-view-bungalow",
+    name: "Bungalow Sân Vườn View Biển",
+    englishName: "Sea View Bungalow",
+    price: "900.000",
+    desc: "Căn Bungalow riêng biệt bao quanh bởi vườn hoa lá mát mắt, sở hữu khoảng hiên rộng cùng ghế võng để lười biếng ngắm biển.",
+    capacity: "Tối đa 2 người lớn + 1 trẻ em",
+    size: "35 m²",
+    amenities: [
+      "1 Giường King rộng rãi",
+      "Sân hiên riêng hướng vườn & biển",
+      "Ghế võng thư giãn ngoài hiên",
+      "Điều hòa, Mini bar",
+      "Bình pha trà & cafe",
+      "Không gian biệt lập yên tĩnh",
+    ],
+    image: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80",
+    longDesc: "Bungalow Sân Vườn View Biển (Sea View Bungalow) mang đến một không gian lưu trú độc đáo và riêng tư. Nằm ẩn mình trong khu vườn xanh mát với những lối đi lát đá nhỏ xinh, căn bungalow sở hữu một khoảng hiên rộng rãi, nơi được bố trí sẵn ghế võng thư giãn. Từ đây, bạn có thể vừa đọc sách, thưởng thức tách trà chiều, vừa ngắm nhìn cảnh biển thơ mộng lấp ló qua những tán lá xanh. Thiết kế mái lá truyền thống kết hợp cùng nội thất gỗ mộc mạc tạo nên vẻ đẹp hài hòa, gần gũi với thiên nhiên.",
+    gallery: [
+      "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1522771731470-ea357ffe3265?auto=format&fit=crop&w=1200&q=80",
+    ],
+    features: [
+      { icon: "bed", text: "Giường King Size 1m8 x 2m" },
+      { icon: "view", text: "View biển & sân vườn" },
+      { icon: "tree", text: "Sân hiên & Ghế võng riêng" },
+      { icon: "bath", text: "Phòng tắm thiết kế mở" },
+      { icon: "minibar", text: "Mini bar & Tủ lạnh" },
+      { icon: "wifi", text: "Free Wifi tốc độ cao" },
+    ]
+  },
+  {
+    id: "ocean-front-family",
+    name: "Phòng Gia Đình Sát Biển",
+    englishName: "Ocean Front Family",
+    price: "1.200.000",
+    desc: "Không gian rộng lớn thiết kế mở cho gia đình hoặc nhóm bạn thân, bước vài bước chân ra thềm cát là chạm tay vào sóng biển.",
+    capacity: "Tối đa 4 người lớn",
+    size: "50 m²",
+    amenities: [
+      "2 Giường đôi lớn (Queen)",
+      "Sát biển 10 bước chân",
+      "Ban công sinh hoạt chung rộng",
+      "Sofa tiếp khách sang trọng",
+      "Mini bar & tủ lạnh nhỏ",
+      "Tiện nghi BBQ sát thềm phòng",
+    ],
+    image: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80",
+    longDesc: "Phòng Gia Đình Sát Biển (Ocean Front Family) là lựa chọn tuyệt vời nhất cho những gia đình hoặc nhóm bạn thân muốn tận hưởng không khí biển cả trọn vẹn nhất. Tọa lạc ở vị trí đẹp nhất của homestay, chỉ cách bãi biển vài bước chân, căn phòng mang đến trải nghiệm 'sống cùng biển' đúng nghĩa. Ban công sinh hoạt chung rộng rãi là nơi lý tưởng để tổ chức những buổi tiệc nướng BBQ hải sản tươi ngon, cùng nhau quây quần trò chuyện dưới bầu trời đầy sao và lắng nghe bản hòa ca của sóng biển.",
+    gallery: [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1528909514045-2f4468942007?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80",
+    ],
+    features: [
+      { icon: "bed", text: "2 Giường Queen Size 1m6 x 2m" },
+      { icon: "view", text: "Mặt tiền biển, cách biển 10m" },
+      { icon: "sofa", text: "Khu vực Sofa tiếp khách" },
+      { icon: "bbq", text: "Bếp nướng BBQ ngoài trời" },
+      { icon: "bath", text: "Phòng tắm rộng rãi" },
+      { icon: "wifi", text: "Free Wifi" },
+    ]
+  }
+]
